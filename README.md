@@ -1,5 +1,3 @@
-# Smrt_Bussiness_MIS_Dashboard
-Business MIS Dashboard built using Microsoft Excel.
 # Smart Business MIS Dashboard
 
 ## 📊 Project Overview
